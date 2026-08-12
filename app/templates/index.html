@@ -1,0 +1,312 @@
+{% load project_filters %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalu Daniel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <link rel="stylesheet" href="{% static "style.css" %}">
+    <link rel="stylesheet" href="{% static "mobile.css" %}">
+    <link rel="stylesheet" href="{% static "mobile2.css" %}">
+    <link rel="shortcut icon" href="{% static "images/my_pic.jpeg"%}">
+</head>
+<body>
+    <div id = "page-wrapper">
+           <header>
+        <span><h3>Kalu <b>Daniel</b> </h3> </span>
+        <nav class = "call_action">
+            <a href= "{% url "home" %}"> <img src="{% static "images/home.png" %}" width = "25" alt="">Home </a>
+            <a href="#services"> <img src="{%static "images/service.png"%}" width = "25" alt="">Services</a>
+            <a href="#skill"> <img src="{% static "images/skills.png" %}" width = "25" alt="">Skills</a>
+            <a href="#project"> <img src="{% static "images/project.png" %}" width = "25" alt="">Projects</a>
+             <a href="#contact-me" class = "hire-me">Hire me</a>
+        </nav>
+        <button class = "menu-btn"></button>
+        <button class = "contact-btn">Hire Me</button>
+       
+    </header>
+    <main>
+        <section class = "sec-1 scroll-animation from-left">
+            <span>
+                <h4>Hi I'm</h4>
+                <small>
+                    <h2>Kalu <b>Daniel</b></h2>
+                    
+                </small>
+                <div class="works">
+                    <span id= "typing"> </span> 
+                    <b class = "cursor">|</b>
+                </div>
+                
+                <p>I'm a Full-Stack Web Developer passionate about building responsive web applications using Python, Django, JavaScript, HTML, and CSS.</p>
+
+                <div class = "call-to-actions">
+                    <a href="#experience" class = "view-work">View my work</a>
+                    <a href="{% static "images/resume.pdf" %}" target="_blank" rel="noopener noreferrer" class = "resume">Download Resume <img src="{% static "images/download.png" %}" width = "20" alt=""></a>
+                </div>
+                <nav>
+                    <a href="https://github.com/kaludaniel195-ux" target = "_blank"><img src="{% static "images/github.png" %}"  width = "30" alt=""></a>
+                    <a href="https://www.linkedin.com/in/kalu-daniel-746b52391" target = "_blank"><img src="{% static "images/linkedin.png" %}" width = "30" alt=""></a>
+                    <a href=""><img src="{% static "images/twitter.png" %}" width = "30" alt=""></a>
+                    <a href="#contact-me"><img src="{% static "images/mail.png" %}" width = "30" alt=""></a>
+                </nav>
+            </span>
+            <div class = "image">
+                <img src="{% static "images/my_pic.jpeg" %}" alt="">
+            </div>
+        </section>
+
+        <section class = "mobile-sec-1">
+              <div class = "image">
+                <img src="{% static "images/my_pic.jpeg" %}" alt="">
+            </div>
+
+            <span>
+                <h4>Hi I'm</h4>
+                <small>
+                    <h2>Kalu <b>Daniel</b></h2>
+                    
+                </small>
+                <div class="works">
+                    <span id= "typing_mobile"> </span> 
+                    <b class = "cursor">|</b>
+                </div>
+                
+                <p>I'm a Full-Stack Web Developer passionate about building responsive web applications using Python, Django, JavaScript, HTML, and CSS.</p>
+
+                <div class = "call-to-actions">
+                    <a href="#experience" class = "view-work">View my work</a>
+                    <a href="{% static "images/resume.pdf" %}" target="_blank" rel="noopener noreferrer" class = "resume">Download Resume <img src="{% static "images/download.png" %}" width = "20" alt=""></a>
+                </div>
+                <nav>
+                    <a href="https://github.com/kaludaniel195-ux" target = "_blank"><img src="{% static "images/github.png" %}"  width = "30" alt=""></a>
+                    <a href="https://www.linkedin.com/in/kalu-daniel-746b52391" target = "_blank"><img src="{% static "images/linkedin.png" %}" width = "30" alt=""></a>
+                    <a href=""><img src="{% static "images/twitter.png" %}" width = "30" alt=""></a>
+                    <a href="#contact-me"><img src="{% static "images/mail.png" %}" width = "30" alt=""></a>
+                </nav>
+            </span>
+
+
+        </section>
+
+        <section class = "sec-2 scroll-animation from-right" id = "skill">
+           <h2>My <b>Skills</b> </h2>
+
+           <nav>
+
+    
+        <div class = "frontend">
+            <h3>Front-end</h3>
+            <span class = "frontend-skills">
+                <small class = "frontend-card">
+                 {% comment %} Updated in javascript {% endcomment %}
+                </small>
+            </span>
+
+           </div>
+
+
+             <div class = "backend">
+            <h3>Back-end</h3>
+            <span class= "backend-skills">
+                <small class = "backend-card">
+                   {% comment %} Updated in javascript {% endcomment %}
+                </small>
+                
+            </span>
+           </div>
+
+           <div class = "database">
+            <h3>Databases</h3>
+            <span class = "database-skills">
+                <small class = "database-card">
+                 {% comment %} Updated in javascript {% endcomment %}
+                </small>
+            </span>
+
+           </div>
+
+           
+           <div class = "tools">
+            <h3>Tools</h3>
+            <span class = "tools-skills">
+                <small class = "tools-card">
+                 {% comment %} Updated in javascript {% endcomment %}
+                </small>
+            </span>
+
+           </div>
+
+           </nav>
+
+        
+        </section>
+
+        <section class="services scroll-animation from-bottom" id = "services">
+             <h2>My <b>Services</b> </h2>
+
+               <div class="projects-container">
+
+                  {% for service in services %}
+                  <div class="project-card">
+                    <div class="project-content">
+                        <h2>{{service.Title}}</h2>
+                        <p>{{service.Description}}</p>
+                    </div>
+                  </div>
+                  
+                  
+                  
+                  
+                  {% endfor %}
+             </div>
+
+        </section>
+
+        <section class="experience scroll-animation from-left" id = "experience">
+              <h2>My <b>Experience</b> </h2>
+
+              <nav class = "all-experiences">
+              {% comment %} Updated in javascript {% endcomment %}
+              
+              </nav>
+        </section>
+
+        <secction class="my-projects scroll-animation zoom-in" id = "project">
+             <h2>Featured <b>Projects</b> </h2>
+             <h3 class="front_project">Frontend</h3>
+             <div class="projects-container">
+
+                  {% for project in project %}
+                  <div class="project-card scroll-animation from-bottom">
+                    <img src="{{project.Image.url}}" alt="">
+                    <div class="project-content">
+                        <h2>{{project.Title}}</h2>
+                        <p>{{project.Description}}</p>
+                        <div class="project-bottom">
+                        <div class="technologies">
+                            {% for technology in project.technologies|split %}
+                              <span>{{technology}}</span>
+                            {% endfor %}
+                        </div>
+                        <a class = "project-link" href="{{project.Link}}"  target = "_blank">View Project ↗</a>
+                    </div>
+                  </div>
+                </div>
+                  
+                  
+                  
+                  {% endfor %}
+             </div>
+
+             <h4 class = "back_project">Backend</h4>
+              <div class="projects-container">
+
+                  {% for project in project_backend %}
+                  <div class="project-card scroll-animation from-bottom">
+                    <img src="{{project.Image.url}}" alt="">
+                    <div class="project-content">
+                        <h2>{{project.Title}}</h2>
+                        <p>{{project.Description}}</p>
+                        <div class="project-bottom">
+                         <div class="technologies">
+                            {% for technology in project.technologies|split %}
+                              <span>{{technology}}</span>
+                            {% endfor %}
+                        </div>
+                        <a class = "project-link" href="{{project.Link}}"  target = "_blank">View Project ↗</a>
+                    </div>
+                  </div>
+                </div>
+                  
+                  
+                  
+                  {% endfor %}
+             </div>
+
+
+             <h4 class = "software_project">Softwares</h4>
+              <div class="projects-container">
+
+                  {% for project in project_software %}
+                  <div class="project-card scroll-animation from-bottom">
+                    <img src="{{project.Image.url}}" alt="">
+                    <div class="project-content">
+                        <h2>{{project.Title}}</h2>
+                        <p>{{project.Description}}</p>
+                        <div class="project-bottom">
+                         <div class="technologies">
+                            {% for technology in project.technologies|split %}
+                              <span>{{technology}}</span>
+                            {% endfor %}
+                        </div>
+                        <a class = "whatsapp-button" href="{{project.whatsapp_link}}"  target = "_blank" rel = "noopener noreferrer" aria-label = "Contact me on Whatsapp" > <i class = "fa-brands fa-whatsapp"></i></a>
+                    </div>
+                  </div>
+                </div>
+                  
+                  
+                  
+                  {% endfor %}
+             </div>
+        </secction>
+
+        <section class="contact-me scroll-animation from-right " id = "contact-me">
+              <h2>Let's <b>Work Together!</b> </h2>
+        
+               <form method="POST">
+                {% csrf_token %}
+               
+                <label >
+                 <b>First Name</b>
+                    <input type="text" name = "first_name">
+                </label>
+                <label >
+                    <b>Last Name</b>
+                    <input type="text" name = "last_name">
+                </label>
+                <label >
+                    <b>E-mail Address</b>
+                    <input type="email" name = "email">
+                </label>
+                <label>
+                <b>Phone number</b>
+                    <input type="number" name = "phone">
+                </label>
+                <label>
+                    <b>Text</b>
+                    <textarea id="" name = "message"></textarea>
+                </label>
+                <button>Submit →</button>
+               </form>
+        </section>
+    </main>
+    <footer>
+        <b>Connect with me</b>
+        <nav>
+            <a href="https://www.linkedin.com/in/kalu-daniel-746b52391" target = "_blank"><img src="{% static "images/linkedin-footer.png" %}" width = "35" alt=""></a>
+            <a href="https://www.instagram.com/heiskalu1/" target = "_blank"><img src="{% static "images/instagram-footer.png" %}" width = "35" alt=""></a>
+            <a href=""><img src="{% static "images/twitter-footer.png" %}" width = "35" alt=""></a>
+            <a href="#contact-me"><img src="{% static "images/mail.png" %}"  width = "35" alt=""></a>
+            <a href="https://github.com/kaludaniel195-ux" target = "_blank"><img src="{% static "images/github-footer.png" %}" alt=""></a>
+        </nav>
+        <p>&copy; Copyright <span class="year"></span>. All rights reserved. Designed by Kalu Daniel</p>
+    </footer>
+    </div>
+   
+    
+    <script src = "{% static "typing.js" %}"></script>
+    <script src = "{% static "adb.js" %}"></script>
+    <script src = "{% static "experience.js" %}"></script>
+    <script src = "{% static "app.js" %}"></script>
+</body>
+</html>
